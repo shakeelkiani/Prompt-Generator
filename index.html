@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Prompt Generator</h1>
+        <p>Transform your simple ideas into comprehensive prompts for production-ready code.</p>
+        <textarea id="userInput" placeholder="Enter your idea here..."></textarea>
+        <div class="options">
+            <input type="checkbox" id="enhancePrompt">
+            <label for="enhancePrompt">Enhance Prompt</label>
+        </div>
+        <button id="generateBtn">Generate Prompt</button>
+        <div id="promptOutput">
+            <button id="copyBtn">Copy to Clipboard</button>
+            <pre id="promptText"></pre>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
